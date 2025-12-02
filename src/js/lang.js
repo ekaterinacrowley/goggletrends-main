@@ -16,7 +16,7 @@ const translations = {
       close: "Cancel"
     },
     header: {
-      menuHome: "Trending",
+      menuHome: "Telegram",
       menuAbout: "News",
       menuContact: "About"
     },
@@ -57,7 +57,7 @@ const translations = {
       close: "İptal"
     },
     header: {
-      menuHome: "Ana Sayfa",
+      menuHome: "Telegram",
       menuAbout: "Hakkımızda",
       menuContact: "İletişim"
     },
@@ -75,7 +75,7 @@ const translations = {
     main: {
         title: "Go OG — Trendleri Takip Et",
         description: "MENA genelinde spor içeriklerini keşfeden ve takip eden topluluk odaklı bir platform.",
-        button: "Bonusu Al",
+        button: "Trendleri ve Haberleri Ara",
       },
     telegram: {
       title: "Bağlantıda Kalın — <span>Telegram'a Katılın</span>",
@@ -143,6 +143,7 @@ function applyTranslations(lang) {
   });
   document.querySelectorAll('[data-i18n="main.description"]').forEach(el => el.textContent = t.main.description);
   document.querySelectorAll('[data-i18n="main.button"]').forEach(el => el.textContent = t.main.button);
+  document.querySelectorAll('[data-i18n-placeholder="main.button"]').forEach(el => el.placeholder = t.main.button);
   // News
   document.querySelectorAll('[data-i18n="news.title"]').forEach(el => el.textContent = t.news.title);
   document.querySelectorAll('[data-i18n="news.viewAll"]').forEach(el => el.textContent = t.news.viewAll);

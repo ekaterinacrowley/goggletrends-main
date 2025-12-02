@@ -16,7 +16,7 @@
         close: "Cancel"
       },
       header: {
-        menuHome: "Trending",
+        menuHome: "Telegram",
         menuAbout: "News",
         menuContact: "About"
       },
@@ -57,7 +57,7 @@
         close: "\u0130ptal"
       },
       header: {
-        menuHome: "Ana Sayfa",
+        menuHome: "Telegram",
         menuAbout: "Hakk\u0131m\u0131zda",
         menuContact: "\u0130leti\u015Fim"
       },
@@ -75,7 +75,7 @@
       main: {
         title: "Go OG \u2014 Trendleri Takip Et",
         description: "MENA genelinde spor i\xE7eriklerini ke\u015Ffeden ve takip eden topluluk odakl\u0131 bir platform.",
-        button: "Bonusu Al"
+        button: "Trendleri ve Haberleri Ara"
       },
       telegram: {
         title: "Ba\u011Flant\u0131da Kal\u0131n \u2014 <span>Telegram'a Kat\u0131l\u0131n</span>",
@@ -129,6 +129,7 @@
     });
     document.querySelectorAll('[data-i18n="main.description"]').forEach((el) => el.textContent = t.main.description);
     document.querySelectorAll('[data-i18n="main.button"]').forEach((el) => el.textContent = t.main.button);
+    document.querySelectorAll('[data-i18n-placeholder="main.button"]').forEach((el) => el.placeholder = t.main.button);
     document.querySelectorAll('[data-i18n="news.title"]').forEach((el) => el.textContent = t.news.title);
     document.querySelectorAll('[data-i18n="news.viewAll"]').forEach((el) => el.textContent = t.news.viewAll);
     document.querySelectorAll('[data-i18n="telegram.title"]').forEach((el) => el.innerHTML = t.telegram.title);

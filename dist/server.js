@@ -4,11 +4,12 @@ const googleTrends = require('google-trends-api');
 
 const app = express();
 const PORT = process.env.PORT || 3000;
-const API_KEY = "9455fa9a233f46f290770aa1018c93e6"; 
+// API ключ для NewsAPI: читаем из переменной окружения `NEWS_API_KEY`.
+const API_KEY = process.env.NEWS_API_KEY || "9455fa9a233f46f290770aa1018c93e6"; 
 
-app.use(express.static("dist")); 
+app.use(express.static(__dirname)); 
 
-// Кастомные новости
+
 const customNews = [
   {
     title: "Галацасарай выиграл важный матч!",
@@ -74,17 +75,17 @@ app.get("/news", async (req, res) => {
 
 
       // Вставляем кастомные новости на вторую и седьмую позиции
-      if (articles.length >= 1) {
-        articles.splice(1, 0, customNews[0]);
-      } else {
-        articles.push(customNews[0]);
-      }
+      // if (articles.length >= 1) {
+      //   articles.splice(1, 0, customNews[0]);
+      // } else {
+      //   articles.push(customNews[0]);
+      // }
 
-      if (articles.length >= 6) {
-        articles.splice(6, 0, customNews[1]);
-      } else {
-        articles.push(customNews[1]);
-      }
+      // if (articles.length >= 6) {
+      //   articles.splice(6, 0, customNews[1]);
+      // } else {
+      //   articles.push(customNews[1]);
+      // }
 
   res.json(articles);
   } catch (err) {
